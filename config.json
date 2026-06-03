@@ -1,0 +1,22 @@
+{
+    "symbols": ["btcusdt", "ethusdt", "solusdt", "adausdt"],
+    "websocket": {
+        "host": "stream.binance.com",
+        "port": "9443",
+        "reconnect_delay_ms": 5000,
+        "ping_interval_ms": 30000
+    },
+    "kdb": {
+        "host": "localhost",
+        "port": 5001,
+        "batch_size": 1000,
+        "flush_interval_ms": 100
+    },
+    "rest_api": {
+        "host": "0.0.0.0",
+        "port": 8080
+    },
+    "ring_buffer": {
+        "capacity": 1048576
+    }
+}
